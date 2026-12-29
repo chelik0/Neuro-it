@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101c2c">
+  <title>NeuroIT — учебная консоль</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#home" aria-label="NeuroIT, главная"><span class="brandmark">N<span>·</span></span><span>Neuro<span class="brandaccent">IT</span><small>УЧЕБНАЯ КОНСОЛЬ</small></span></a>
+    <div class="navlabel">НАВИГАЦИЯ</div>
+    <nav id="navigation" aria-label="Основная навигация"></nav>
+    <div class="sidebottom"><div class="sidecard"><span class="sidecard-icon">◇</span><strong>Твой трек</strong><p>AI для IT-специалистов</p><div class="sideprogress"><i id="sidebarProgress"></i></div><small id="sidePercent">0% пройдено</small></div><div class="version"><span class="statusdot"></span> Учебная среда <span>v1.0</span></div></div>
+  </aside>
+  <div class="shell">
+    <header class="topbar"><button class="menu" id="menu" aria-label="Открыть меню">☰</button><div class="crumb">Рабочее пространство <span>/</span> <b id="crumb">Обзор</b></div><div class="topactions"><button class="searchbutton" id="searchOpen" aria-label="Поиск по материалам"><span class="searchicon"></span><span>Поиск</span><kbd>Ctrl K</kbd></button><div class="avatar" title="Локальный профиль ученика">У</div></div></header>
+    <main id="main" tabindex="-1"></main>
+  </div>
+  <dialog id="searchDialog"><div class="dialoghead"><h2>Поиск по курсу</h2><button class="close" id="searchClose" aria-label="Закрыть">×</button></div><input id="searchInput" placeholder="Например, DNS или промпт" autocomplete="off"><div id="searchResults"></div></dialog>
+  <script src="app.js"></script>
+  <script src="account.js"></script>
+</body>
+</html>
